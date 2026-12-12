@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/sjayjay005/oops-pwa/master/projects/web/public/icons/og-card.png" alt="Oops. Team fines, seconded by your mates." width="720"></p>
+
 # Oops wiki
 
 The project documents, moved here from the `docs` folder of the repository.
