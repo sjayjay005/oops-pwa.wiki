@@ -1,5 +1,9 @@
 Source of `Logo.dc.html`, moved from `docs/design` in the repository. [Design](Design) explains how to read it.
 
+The app icon and the share card as they ship in `projects/web/public/icons`:
+
+<img src="https://raw.githubusercontent.com/sjayjay005/oops-pwa/master/projects/web/public/icons/icon-192x192.png" alt="Oops app icon" width="96"> <img src="https://raw.githubusercontent.com/sjayjay005/oops-pwa/master/projects/web/public/icons/og-card.png" alt="Oops share card" width="480">
+
 ```html
 <!doctype html>
 <html lang="en">
